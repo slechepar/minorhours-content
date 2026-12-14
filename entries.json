@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "issues": [
+    {
+      "number": 46,
+      "date": "2026-12-11",
+      "type": "sentence",
+      "text": "Hata bunun neresinde belli değil.",
+      "companion": {
+        "type": "film",
+        "title": "Duvara Karşı",
+        "creator": "Fatih Akın",
+        "year": 2004,
+        "url": "https://letterboxd.com/film/head-on-2004/"
+      }
+    },
+    {
+      "number": 47,
+      "date": "2026-12-12",
+      "type": "sentence",
+      "text": "Rüzgarın en hızlı zamanıydı, gecenin en keskin kenarı.",
+      "companion": {
+        "type": "song",
+        "title": "Bloodhail",
+        "creator": "Have a Nice Life",
+        "year": 2008,
+        "url": "https://open.spotify.com/track/5qZ4c1EBVWpmz1GBaks8Uq"
+      }
+    },
+    {
+      "number": 48,
+      "date": "2026-12-13",
+      "type": "sunday",
+      "items": [
+        "biri hâlâ kasetin B yüzünü sonuna kadar dinliyor.",
+        "pazar sabahı fırın kuyruğunda herkes biraz uykulu, biraz iyi.",
+        "yıllar sonra karşılaşınca aynı şarkıyı hatırlayan arkadaşlar var."
+      ],
+      "companion": {
+        "type": "film",
+        "title": "Only Lovers Left Alive",
+        "creator": "Jim Jarmusch",
+        "year": 2013,
+        "url": "https://letterboxd.com/film/only-lovers-left-alive/"
+      },
+      "hint": "gece, vampirler, plaklar"
+    }
+  ]
+}
