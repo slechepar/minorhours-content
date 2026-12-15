@@ -2,6 +2,140 @@
   "schemaVersion": 1,
   "issues": [
     {
+      "number": 36,
+      "date": "2026-12-01",
+      "type": "sentence",
+      "text": "Bir sonbahar akşamı bir karanlık bir gam.",
+      "companion": {
+        "type": "film",
+        "title": "Sonbahar",
+        "creator": "Özcan Alper",
+        "year": 2008,
+        "url": "https://letterboxd.com/film/autumn/"
+      }
+    },
+    {
+      "number": 37,
+      "date": "2026-12-02",
+      "type": "sentence",
+      "text": "Aşk bir camın kırılma sesi.",
+      "companion": {
+        "type": "song",
+        "title": "Sometimes",
+        "creator": "My Bloody Valentine",
+        "year": 1991,
+        "url": "https://open.spotify.com/track/5CXokdWISVHIcq4BsKwDvJ"
+      }
+    },
+    {
+      "number": 38,
+      "date": "2026-12-03",
+      "type": "sentence",
+      "text": "Bir insanın her şeyini sevmek yasaklanmalı kardeşim.",
+      "companion": {
+        "type": "film",
+        "title": "Before Sunrise",
+        "creator": "Richard Linklater",
+        "year": 1995,
+        "url": "https://letterboxd.com/film/before-sunrise/"
+      }
+    },
+    {
+      "number": 39,
+      "date": "2026-12-04",
+      "type": "sentence",
+      "text": "Lambalar söndü şehrimde.",
+      "companion": {
+        "type": "song",
+        "title": "NYC",
+        "creator": "Interpol",
+        "year": 2002,
+        "url": "https://open.spotify.com/track/4PAR0Zp6Mbu3p6NKYClgBr"
+      }
+    },
+    {
+      "number": 40,
+      "date": "2026-12-05",
+      "type": "sentence",
+      "text": "Bir yarasa uçar durur zifiri karanlık.",
+      "companion": {
+        "type": "film",
+        "title": "The Crow",
+        "creator": "Alex Proyas",
+        "year": 1994,
+        "url": "https://letterboxd.com/film/the-crow/"
+      }
+    },
+    {
+      "number": 41,
+      "date": "2026-12-06",
+      "type": "sunday",
+      "items": [
+        "çok özledim nohut yemeyi seninle.",
+        "düdüğü ötmeden geleceğim.",
+        "alabildiğine çikolata, manolya ve frambuaz."
+      ],
+      "companion": {
+        "type": "song",
+        "title": "Cherry-coloured Funk",
+        "creator": "Cocteau Twins",
+        "year": 1990,
+        "url": "https://open.spotify.com/track/37pKTyMwalomKCZjxTc2QZ"
+      }
+    },
+    {
+      "number": 42,
+      "date": "2026-12-07",
+      "type": "sentence",
+      "text": "Havalar hep soğuk hem ne soğuk bu sene.",
+      "companion": {
+        "type": "film",
+        "title": "Lovers of the Arctic Circle",
+        "creator": "Julio Medem",
+        "year": 1998,
+        "url": "https://letterboxd.com/film/lovers-of-the-arctic-circle/"
+      }
+    },
+    {
+      "number": 43,
+      "date": "2026-12-08",
+      "type": "sentence",
+      "text": "Susulacağı kadar susulur.",
+      "companion": {
+        "type": "song",
+        "title": "Atmosphere",
+        "creator": "Joy Division",
+        "year": 1980,
+        "url": "https://open.spotify.com/track/7k42ztYdHyKWrKrENxwjkV"
+      }
+    },
+    {
+      "number": 44,
+      "date": "2026-12-09",
+      "type": "sentence",
+      "text": "Gözlerinin gerisinde…",
+      "companion": {
+        "type": "film",
+        "title": "Chungking Express",
+        "creator": "Wong Kar-wai",
+        "year": 1994,
+        "url": "https://letterboxd.com/film/chungking-express/"
+      }
+    },
+    {
+      "number": 45,
+      "date": "2026-12-10",
+      "type": "sentence",
+      "text": "Gecenin kulağında fısıltılarınla…",
+      "companion": {
+        "type": "song",
+        "title": "Dream House",
+        "creator": "Deafheaven",
+        "year": 2013,
+        "url": "https://open.spotify.com/track/6l3A2EWZSOA8LTMmzRCyD3"
+      }
+    },
+    {
       "number": 46,
       "date": "2026-12-11",
       "type": "sentence",
@@ -44,6 +178,128 @@
         "url": "https://letterboxd.com/film/only-lovers-left-alive/"
       },
       "hint": "gece, vampirler, plaklar"
+    },
+    {
+      "number": 49,
+      "date": "2026-12-14",
+      "type": "sentence",
+      "text": "Postacılar gelmiyor gayrı kapıma.",
+      "companion": {
+        "type": "song",
+        "title": "Pictures of You",
+        "creator": "The Cure",
+        "year": 1989,
+        "url": "https://open.spotify.com/track/2r2ITLmAOs7lVvZOaQyTFw"
+      }
+    },
+    {
+      "number": 50,
+      "date": "2026-12-15",
+      "type": "sentence",
+      "text": "Saat 2 sularında bir öküz oturdu içime kalkmıyor.",
+      "companion": {
+        "type": "film",
+        "title": "The Lobster",
+        "creator": "Yorgos Lanthimos",
+        "year": 2015,
+        "url": "https://letterboxd.com/film/the-lobster/"
+      }
+    },
+    {
+      "number": 51,
+      "date": "2026-12-16",
+      "type": "sentence",
+      "text": "Yağmur var yağmur yağıyor yağmur duruyor umrumda değil.",
+      "companion": {
+        "type": "song",
+        "title": "Alison",
+        "creator": "Slowdive",
+        "year": 1993,
+        "url": "https://open.spotify.com/track/33HRECrmuelZxOpid6XTNX",
+        "note": "Yağmur başlarsa"
+      }
+    },
+    {
+      "number": 52,
+      "date": "2026-12-17",
+      "type": "sentence",
+      "text": "Uyudum uyandım ah yine mahzunum.",
+      "companion": {
+        "type": "film",
+        "title": "Groundhog Day",
+        "creator": "Harold Ramis",
+        "year": 1993,
+        "url": "https://letterboxd.com/film/groundhog-day/"
+      }
+    },
+    {
+      "number": 53,
+      "date": "2026-12-18",
+      "type": "sentence",
+      "text": "Bir zamanlar ben de yiğit bir adamdım.",
+      "companion": {
+        "type": "song",
+        "title": "Autre temps",
+        "creator": "Alcest",
+        "year": 2012,
+        "url": "https://open.spotify.com/track/50dpeks48j0zMECIKVAGUG"
+      }
+    },
+    {
+      "number": 54,
+      "date": "2026-12-19",
+      "type": "sentence",
+      "text": "Makine değil sonuçta bu insanoğlu işte.",
+      "companion": {
+        "type": "film",
+        "title": "I, Daniel Blake",
+        "creator": "Ken Loach",
+        "year": 2016,
+        "url": "https://letterboxd.com/film/i-daniel-blake/"
+      }
+    },
+    {
+      "number": 55,
+      "date": "2026-12-20",
+      "type": "sunday",
+      "items": [
+        "yeni yıla girilecek.",
+        "dilekler tutulacak.",
+        "ben yine sana aşık olacağım."
+      ],
+      "companion": {
+        "type": "film",
+        "title": "Sevmek Zamanı",
+        "creator": "Metin Erksan",
+        "year": 1965,
+        "url": "https://letterboxd.com/film/time-to-love/"
+      }
+    },
+    {
+      "number": 56,
+      "date": "2026-12-21",
+      "type": "sentence",
+      "text": "Geriye kalır güneş sarısı gömleği.",
+      "companion": {
+        "type": "song",
+        "title": "Her",
+        "creator": "Sadness",
+        "year": 2015,
+        "url": "https://open.spotify.com/track/2fXlz7kaUf94TineY960y6"
+      }
+    },
+    {
+      "number": 57,
+      "date": "2026-12-22",
+      "type": "sentence",
+      "text": "Günlerden bir gün gönül yine dellendi.",
+      "companion": {
+        "type": "film",
+        "title": "Temmuz'da",
+        "creator": "Fatih Akın",
+        "year": 2000,
+        "url": "https://letterboxd.com/film/in-july/"
+      }
     }
   ]
 }
