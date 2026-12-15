@@ -300,6 +300,19 @@
         "year": 2000,
         "url": "https://letterboxd.com/film/in-july/"
       }
+    },
+    {
+      "number": 58,
+      "date": "2026-12-23",
+      "type": "sentence",
+      "text": "Mevsim hep kış olsun, sana bir şey olmasın.",
+      "companion": {
+        "type": "song",
+        "title": "Dead Winter Days",
+        "creator": "Agalloch",
+        "year": 1999,
+        "url": "https://open.spotify.com/track/1XM3VJCPukdRJWRBzlZWAP"
+      }
     }
   ]
 }
