@@ -44,13 +44,13 @@
       "number": 39,
       "date": "2026-12-04",
       "type": "sentence",
-      "text": "Lambalar söndü şehrimde.",
+      "text": "Geriye kalır güneş sarısı gömleği.",
       "companion": {
         "type": "song",
-        "title": "NYC",
-        "creator": "Interpol",
-        "year": 2002,
-        "url": "https://open.spotify.com/track/4PAR0Zp6Mbu3p6NKYClgBr"
+        "title": "Her",
+        "creator": "Sadness",
+        "year": 2015,
+        "url": "https://open.spotify.com/track/2fXlz7kaUf94TineY960y6"
       }
     },
     {
@@ -100,13 +100,13 @@
       "number": 43,
       "date": "2026-12-08",
       "type": "sentence",
-      "text": "Susulacağı kadar susulur.",
+      "text": "Mevsim hep kış olsun, sana bir şey olmasın.",
       "companion": {
         "type": "song",
-        "title": "Atmosphere",
-        "creator": "Joy Division",
-        "year": 1980,
-        "url": "https://open.spotify.com/track/7k42ztYdHyKWrKrENxwjkV"
+        "title": "Dead Winter Days",
+        "creator": "Agalloch",
+        "year": 1999,
+        "url": "https://open.spotify.com/track/1XM3VJCPukdRJWRBzlZWAP"
       }
     },
     {
@@ -139,13 +139,13 @@
       "number": 46,
       "date": "2026-12-11",
       "type": "sentence",
-      "text": "Hata bunun neresinde belli değil.",
+      "text": "Günlerden bir gün gönül yine dellendi.",
       "companion": {
         "type": "film",
-        "title": "Duvara Karşı",
+        "title": "Temmuz'da",
         "creator": "Fatih Akın",
-        "year": 2004,
-        "url": "https://letterboxd.com/film/head-on-2004/"
+        "year": 2000,
+        "url": "https://letterboxd.com/film/in-july/"
       }
     },
     {
@@ -279,39 +279,39 @@
       "number": 56,
       "date": "2026-12-21",
       "type": "sentence",
-      "text": "Geriye kalır güneş sarısı gömleği.",
+      "text": "Lambalar söndü şehrimde.",
       "companion": {
         "type": "song",
-        "title": "Her",
-        "creator": "Sadness",
-        "year": 2015,
-        "url": "https://open.spotify.com/track/2fXlz7kaUf94TineY960y6"
+        "title": "NYC",
+        "creator": "Interpol",
+        "year": 2002,
+        "url": "https://open.spotify.com/track/4PAR0Zp6Mbu3p6NKYClgBr"
       }
     },
     {
       "number": 57,
       "date": "2026-12-22",
       "type": "sentence",
-      "text": "Günlerden bir gün gönül yine dellendi.",
+      "text": "Hata bunun neresinde belli değil.",
       "companion": {
         "type": "film",
-        "title": "Temmuz'da",
+        "title": "Duvara Karşı",
         "creator": "Fatih Akın",
-        "year": 2000,
-        "url": "https://letterboxd.com/film/in-july/"
+        "year": 2004,
+        "url": "https://letterboxd.com/film/head-on-2004/"
       }
     },
     {
       "number": 58,
       "date": "2026-12-23",
       "type": "sentence",
-      "text": "Mevsim hep kış olsun, sana bir şey olmasın.",
+      "text": "Susulacağı kadar susulur.",
       "companion": {
         "type": "song",
-        "title": "Dead Winter Days",
-        "creator": "Agalloch",
-        "year": 1999,
-        "url": "https://open.spotify.com/track/1XM3VJCPukdRJWRBzlZWAP"
+        "title": "Atmosphere",
+        "creator": "Joy Division",
+        "year": 1980,
+        "url": "https://open.spotify.com/track/7k42ztYdHyKWrKrENxwjkV"
       }
     }
   ]
