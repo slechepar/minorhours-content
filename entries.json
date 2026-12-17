@@ -313,6 +313,19 @@
         "year": 1980,
         "url": "https://open.spotify.com/track/7k42ztYdHyKWrKrENxwjkV"
       }
+    },
+    {
+      "number": 59,
+      "date": "2026-12-24",
+      "type": "sentence",
+      "text": "Yokluğun karanlık ve duru.",
+      "companion": {
+        "type": "film",
+        "title": "Christmas, Again",
+        "creator": "Charles Poekel",
+        "year": 2014,
+        "url": "https://letterboxd.com/film/christmas-again/"
+      }
     }
   ]
 }
