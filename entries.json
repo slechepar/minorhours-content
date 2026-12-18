@@ -326,6 +326,19 @@
         "year": 2014,
         "url": "https://letterboxd.com/film/christmas-again/"
       }
+    },
+    {
+      "number": 60,
+      "date": "2026-12-25",
+      "type": "sentence",
+      "text": "Büyük olasılıkla bu evin içini bir daha asla göremeyeceğim.",
+      "companion": {
+        "type": "song",
+        "title": "Back to the Old House",
+        "creator": "The Smiths",
+        "year": 1984,
+        "url": "https://open.spotify.com/track/62v1MU1PFXL6AUTyST8PJU"
+      }
     }
   ]
 }
