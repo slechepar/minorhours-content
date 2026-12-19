@@ -339,6 +339,19 @@
         "year": 1984,
         "url": "https://open.spotify.com/track/62v1MU1PFXL6AUTyST8PJU"
       }
+    },
+    {
+      "number": 61,
+      "date": "2026-12-26",
+      "type": "sentence",
+      "text": "Kırmızıya çalan bir loşlukta kendimi uyurken gördüm.",
+      "companion": {
+        "type": "film",
+        "title": "Enter the Void",
+        "creator": "Gaspar Noé",
+        "year": 2009,
+        "url": "https://letterboxd.com/film/enter-the-void/"
+      }
     }
   ]
 }
