@@ -352,6 +352,23 @@
         "year": 2009,
         "url": "https://letterboxd.com/film/enter-the-void/"
       }
+    },
+    {
+      "number": 62,
+      "date": "2026-12-27",
+      "type": "sunday",
+      "items": [
+        "Efe tombala oynayacak.",
+        "Zeynep dedesiyle yemek yiyecek.",
+        "minik Kenan kartopu oynayacak."
+      ],
+      "companion": {
+        "type": "song",
+        "title": "Beatrix",
+        "creator": "Cocteau Twins",
+        "year": 1984,
+        "url": "https://open.spotify.com/track/5IR9k9SMKS0kuEHAVtZIhG"
+      }
     }
   ]
 }
