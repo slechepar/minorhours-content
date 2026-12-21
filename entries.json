@@ -369,6 +369,19 @@
         "year": 1984,
         "url": "https://open.spotify.com/track/5IR9k9SMKS0kuEHAVtZIhG"
       }
+    },
+    {
+      "number": 63,
+      "date": "2026-12-28",
+      "type": "sentence",
+      "text": "Esnaf selamı oldu bir hatıra.",
+      "companion": {
+        "type": "film",
+        "title": "Tabutta Rövaşata",
+        "creator": "Derviş Zaim",
+        "year": 1996,
+        "url": "https://letterboxd.com/film/somersault-in-a-coffin/"
+      }
     }
   ]
 }
