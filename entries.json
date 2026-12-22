@@ -382,6 +382,19 @@
         "year": 1996,
         "url": "https://letterboxd.com/film/somersault-in-a-coffin/"
       }
+    },
+    {
+      "number": 64,
+      "date": "2026-12-29",
+      "type": "sentence",
+      "text": "Ellerin çırpındı adını bilmediğim bir kıyıda.",
+      "companion": {
+        "type": "song",
+        "title": "Sur l'océan couleur de fer",
+        "creator": "Alcest",
+        "year": 2010,
+        "url": "https://open.spotify.com/track/20ay5NHFZvKZhM5U36ooaz"
+      }
     }
   ]
 }
