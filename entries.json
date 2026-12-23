@@ -347,10 +347,10 @@
       "text": "Kırmızıya çalan bir loşlukta kendimi uyurken gördüm.",
       "companion": {
         "type": "film",
-        "title": "Enter the Void",
-        "creator": "Gaspar Noé",
-        "year": 2009,
-        "url": "https://letterboxd.com/film/enter-the-void/"
+        "title": "The Element of Crime",
+        "creator": "Lars von Trier",
+        "year": 1984,
+        "url": "https://letterboxd.com/film/the-element-of-crime/"
       }
     },
     {
@@ -394,6 +394,19 @@
         "creator": "Alcest",
         "year": 2010,
         "url": "https://open.spotify.com/track/20ay5NHFZvKZhM5U36ooaz"
+      }
+    },
+    {
+      "number": 65,
+      "date": "2026-12-30",
+      "type": "sentence",
+      "text": "Büyük büyük sevmenin öyle hengamede mütevazı bir vedası oluyor ya sonra.",
+      "companion": {
+        "type": "film",
+        "title": "Cold War",
+        "creator": "Paweł Pawlikowski",
+        "year": 2018,
+        "url": "https://letterboxd.com/film/cold-war-2018/"
       }
     }
   ]
