@@ -408,6 +408,19 @@
         "year": 2018,
         "url": "https://letterboxd.com/film/cold-war-2018/"
       }
+    },
+    {
+      "number": 66,
+      "date": "2026-12-31",
+      "type": "sentence",
+      "text": "Yıl devrilir neler olur ama kalp unutmaz tek bir an.",
+      "companion": {
+        "type": "song",
+        "title": "The Longest Year",
+        "creator": "Katatonia",
+        "year": 2009,
+        "url": "https://open.spotify.com/track/3hjlbE0SGa14RtACTBJoLz"
+      }
     }
   ]
 }
