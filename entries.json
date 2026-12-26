@@ -434,6 +434,19 @@
         "year": 2016,
         "url": "https://letterboxd.com/film/sing-street/"
       }
+    },
+    {
+      "number": 68,
+      "date": "2027-01-02",
+      "type": "sentence",
+      "text": "Her tekrarında bir parça daha az kalıyor insanda.",
+      "companion": {
+        "type": "song",
+        "title": "Yine Aynı Şeyi Yaptım",
+        "creator": "Jakuzi",
+        "year": 2016,
+        "url": "https://open.spotify.com/track/27Biu3sTKjXVl7UZbpLGGY"
+      }
     }
   ]
 }
