@@ -447,6 +447,23 @@
         "year": 2016,
         "url": "https://open.spotify.com/track/27Biu3sTKjXVl7UZbpLGGY"
       }
+    },
+    {
+      "number": 69,
+      "date": "2027-01-03",
+      "type": "sunday",
+      "items": [
+        "buyursunlar misafirim olsunlar.",
+        "zürafa mesela, gergedan da olur, hatta panda.",
+        "seni beklemek güzeldir çekirdekleri ayıklanmış bir karpuzu yemekten."
+      ],
+      "companion": {
+        "type": "film",
+        "title": "As Good as It Gets",
+        "creator": "James L. Brooks",
+        "year": 1997,
+        "url": "https://letterboxd.com/film/as-good-as-it-gets/"
+      }
     }
   ]
 }
