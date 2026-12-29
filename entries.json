@@ -477,6 +477,19 @@
         "year": 2015,
         "url": "https://open.spotify.com/track/5cNkp5LaefHtsvGOHImJMj"
       }
+    },
+    {
+      "number": 71,
+      "date": "2027-01-05",
+      "type": "sentence",
+      "text": "Ama sen hâlâ kırmızı bir sonsuzlukta beni anımsıyorsun.",
+      "companion": {
+        "type": "film",
+        "title": "Three Colours: Red",
+        "creator": "Krzysztof Kieślowski",
+        "year": 1994,
+        "url": "https://letterboxd.com/film/three-colors-red/"
+      }
     }
   ]
 }
