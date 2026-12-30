@@ -490,6 +490,19 @@
         "year": 1994,
         "url": "https://letterboxd.com/film/three-colors-red/"
       }
+    },
+    {
+      "number": 72,
+      "date": "2027-01-06",
+      "type": "sentence",
+      "text": "Geceyi kımıldatan o deli rüzgar sildi ruhumuzu dalga dalga.",
+      "companion": {
+        "type": "song",
+        "title": "So We Won't Forget",
+        "creator": "Khruangbin",
+        "year": 2020,
+        "url": "https://open.spotify.com/track/4HpFU6eMThgW6Cael5AwYy"
+      }
     }
   ]
 }
