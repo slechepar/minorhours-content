@@ -503,6 +503,19 @@
         "year": 2020,
         "url": "https://open.spotify.com/track/4HpFU6eMThgW6Cael5AwYy"
       }
+    },
+    {
+      "number": 73,
+      "date": "2027-01-07",
+      "type": "sentence",
+      "text": "Sen güzellikler yağmurusun ıslanmaz dururum öyle.",
+      "companion": {
+        "type": "film",
+        "title": "Dolls",
+        "creator": "Takeshi Kitano",
+        "year": 2002,
+        "url": "https://letterboxd.com/film/dolls-2002/"
+      }
     }
   ]
 }
