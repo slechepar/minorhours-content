@@ -508,13 +508,26 @@
       "number": 73,
       "date": "2027-01-07",
       "type": "sentence",
-      "text": "Sen güzellikler yağmurusun ıslanmaz dururum öyle.",
+      "text": "Sen güzellikler yağmurusun, ıslanmaz dururum öyle.",
       "companion": {
         "type": "film",
         "title": "Dolls",
         "creator": "Takeshi Kitano",
         "year": 2002,
         "url": "https://letterboxd.com/film/dolls-2002/"
+      }
+    },
+    {
+      "number": 74,
+      "date": "2027-01-08",
+      "type": "sentence",
+      "text": "Neden aylardır bu karanlık dolabın içerisindeyim?",
+      "companion": {
+        "type": "song",
+        "title": "Cold Night",
+        "creator": "Galaxie 500",
+        "year": 1990,
+        "url": "https://open.spotify.com/track/77Thdu78QWOK6OAnX5fSlK"
       }
     }
   ]
